@@ -1,0 +1,375 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+<meta name="color-scheme" content="dark" />
+<meta name="description" content="Jami Johnson’s home study passed November 2, 2026. Help bring her child home from Kenya — $20 raised from 3 donors toward the $15,000 goal, first step $500." />
+<link rel="icon" href="data:," />
+<title>Bringing Jami’s Child Home from Kenya — Woman Lift Up</title>
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,600;0,800;1,600&family=Public+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+<style>
+  :root{
+    --black:#0b0a0c;
+    --coal:#141116;
+    --coal-2:#1c1820;
+    --line:#2e2833;
+    --pink:#ec008c;
+    --pink-bright:#ff3aa8;
+    --pink-soft:#ffd7ec;
+    --gold:#d4a017;
+    --gold-bright:#f2c94c;
+    --ink:#f7f2f5;
+    --muted:#c9bcc4;
+    --faint:#9b8d97;
+  }
+  *{box-sizing:border-box}
+  html{scroll-behavior:smooth}
+  body{
+    margin:0;background:var(--black);color:var(--ink);
+    font-family:"Public Sans",system-ui,-apple-system,sans-serif;
+    font-size:17px;line-height:1.6;
+    -webkit-font-smoothing:antialiased;
+  }
+  img{max-width:100%;display:block}
+  a{color:var(--pink-bright)}
+  .wrap{max-width:1120px;margin:0 auto;padding:0 20px}
+  h1,h2,h3{font-family:"Playfair Display",Georgia,serif;line-height:1.12;margin:0}
+  .serif-i{font-family:"Playfair Display",Georgia,serif;font-style:italic}
+
+  /* ---------- top bar ---------- */
+  .topbar{
+    position:sticky;top:0;z-index:50;
+    background:rgba(11,10,12,.94);backdrop-filter:blur(8px);
+    border-bottom:2px solid var(--gold);
+  }
+  .topbar-in{display:flex;align-items:center;gap:14px;padding:10px 0;flex-wrap:wrap}
+  .brand{font-family:"Playfair Display",Georgia,serif;font-weight:800;font-size:22px;letter-spacing:.04em;color:var(--ink);text-decoration:none}
+  .brand span{color:var(--pink)}
+  .brand small{display:block;font-family:"Public Sans",sans-serif;font-weight:600;font-size:10.5px;letter-spacing:.22em;color:var(--gold-bright);text-transform:uppercase}
+  nav.main{margin-left:auto;display:flex;gap:4px;flex-wrap:wrap;align-items:center}
+  nav.main a{
+    color:var(--ink);text-decoration:none;font-weight:600;font-size:14.5px;
+    padding:10px 12px;min-height:44px;display:inline-flex;align-items:center;border-radius:6px;
+  }
+  nav.main a:hover{color:var(--pink-bright)}
+  .btn{
+    display:inline-flex;align-items:center;justify-content:center;gap:8px;
+    min-height:48px;padding:12px 26px;border-radius:8px;
+    font-weight:800;font-size:16px;text-decoration:none;border:2px solid transparent;
+    transition:transform .15s ease, background .15s ease;
+  }
+  .btn:active{transform:scale(.98)}
+  .btn-pink{background:var(--pink);color:#fff}
+  .btn-pink:hover{background:var(--pink-bright);color:#fff}
+  .btn-gold{background:var(--gold);color:#171106}
+  .btn-gold:hover{background:var(--gold-bright);color:#171106}
+  .btn-outline{border-color:var(--gold);color:var(--gold-bright);background:transparent}
+  .btn-outline:hover{border-color:var(--gold-bright);color:#fff}
+  .btn-venmo{background:#008cff;color:#fff}
+  .btn-venmo:hover{background:#00a3ff;color:#fff}
+  .btn-paypal{background:#0070e0;color:#fff}
+  .btn-paypal:hover{background:#005ea6;color:#fff}
+  .btn-sm{min-height:44px;padding:9px 20px;font-size:15px}
+  .venmo-box{
+    background:var(--coal-2);border:1px solid var(--line);border-top:5px solid #008cff;
+    border-radius:12px;padding:26px 30px;
+    display:flex;gap:24px;align-items:center;justify-content:space-between;flex-wrap:wrap;
+  }
+  .venmo-box h3{font-size:24px;margin-bottom:6px}
+  .venmo-box h3 span{color:#4db2ff}
+  .venmo-box p{color:var(--muted);margin:0;max-width:38em}
+  .venmo-box p strong{color:var(--ink)}
+  .venmo-box .btn{flex:none}
+  .give-row{display:grid;grid-template-columns:1fr 1fr;gap:22px}
+  @media (max-width:820px){ .give-row{grid-template-columns:1fr} }
+  .give-row .venmo-box{height:100%}
+  .paypal-box{
+    background:var(--coal-2);border:1px solid var(--line);border-top:5px solid #0070e0;
+    border-radius:12px;padding:26px 30px;height:100%;
+    display:flex;gap:24px;align-items:center;justify-content:space-between;flex-wrap:wrap;
+  }
+  .paypal-box h3{font-size:24px;margin-bottom:6px}
+  .paypal-box h3 span{color:#4da3ff}
+  .paypal-box p{color:var(--muted);margin:0;max-width:38em}
+  .paypal-box p strong{color:var(--ink)}
+  .paypal-box .btn{flex:none}
+  @media (max-width:640px){ nav.main a{padding:10px 8px;font-size:13.5px} .brand{font-size:19px} }
+
+  /* ---------- hero ---------- */
+  .hero{border-bottom:1px solid var(--line);background:
+    radial-gradient(900px 480px at 85% -10%, rgba(236,0,140,.16), transparent 60%),
+    radial-gradient(700px 420px at 0% 110%, rgba(212,160,23,.10), transparent 55%),
+    var(--black);}
+  .hero-in{display:grid;grid-template-columns:1.15fr .85fr;gap:44px;padding:56px 0 64px;align-items:center}
+  @media (max-width:860px){ .hero-in{grid-template-columns:1fr;padding:40px 0 48px} }
+  .gt-badge{
+    display:inline-block;background:var(--gold);color:#171106;font-weight:800;
+    font-size:13.5px;letter-spacing:.06em;text-transform:uppercase;
+    padding:7px 14px;border-radius:999px;margin-bottom:20px;
+  }
+  .hero h1{font-size:clamp(42px,6.5vw,68px);font-weight:800}
+  .hero h1 .pink{color:var(--pink)}
+  .hero h1 .gold{color:var(--gold-bright)}
+  .hero .lede{font-size:19px;color:var(--muted);max-width:34em;margin:20px 0 8px}
+  .hero .founder-line{font-size:15px;color:var(--faint);margin:0 0 28px}
+  .hero .founder-line strong{color:var(--ink)}
+  .hero-ctas{display:flex;gap:12px;flex-wrap:wrap}
+  .hero-photo{position:relative}
+  .hero-photo img{border-radius:14px;border:3px solid var(--gold);aspect-ratio:1/1;object-fit:cover;width:100%}
+  .hero-photo figcaption{
+    margin-top:12px;font-size:14px;color:var(--muted);text-align:center;
+  }
+  .hero-photo figcaption strong{color:var(--ink)}
+
+  /* ---------- challenge strip ---------- */
+  .strip{background:var(--pink);color:#fff}
+  .strip-in{display:flex;gap:18px;align-items:center;justify-content:space-between;flex-wrap:wrap;padding:18px 0}
+  .strip p{margin:0;font-weight:700;font-size:17px}
+  .strip p strong{font-size:20px}
+  .strip .btn{background:#fff;color:#a30062;flex:none}
+  .strip .btn:hover{background:var(--pink-soft);color:#a30062}
+
+  /* ---------- sections ---------- */
+  section.block{padding:64px 0}
+  section.block.alt{background:var(--coal)}
+  .sec-head{max-width:46em;margin-bottom:36px}
+  .sec-head h2{font-size:clamp(30px,4.5vw,42px);font-weight:800}
+  .sec-head h2 .pink{color:var(--pink)}
+  .sec-head h2 .gold{color:var(--gold-bright)}
+  .sec-head p{color:var(--muted);font-size:17.5px;margin:12px 0 0}
+  .checked{font-size:13.5px;color:var(--faint);margin-top:10px}
+
+  /* ---------- campaign cards ---------- */
+  .campaign{
+    background:var(--coal-2);border:1px solid var(--line);border-top:5px solid var(--pink);
+    border-radius:12px;padding:30px;margin-bottom:26px;
+    display:grid;grid-template-columns:1fr 320px;gap:32px;
+  }
+  .campaign.gold-top{border-top-color:var(--gold)}
+  @media (max-width:820px){ .campaign{grid-template-columns:1fr} }
+  .campaign h3{font-size:27px;font-weight:800;margin-bottom:6px}
+  .campaign .where{font-size:13px;font-weight:700;letter-spacing:.14em;text-transform:uppercase;color:var(--gold-bright);margin:0 0 12px}
+  .campaign p{color:var(--muted);margin:0 0 12px}
+  .campaign p strong{color:var(--ink)}
+  .factbox{
+    background:var(--black);border:1px solid var(--line);border-radius:10px;padding:20px;
+    align-self:start;
+  }
+  .factbox .raised{font-family:"Playfair Display",Georgia,serif;font-size:38px;font-weight:800;color:var(--ink);line-height:1}
+  .factbox .raised small{font-size:17px;color:var(--muted);font-family:"Public Sans",sans-serif;font-weight:600}
+  .factbox .donors{color:var(--muted);font-size:14.5px;margin:6px 0 14px}
+  .bar{height:10px;background:#2b2530;border-radius:99px;overflow:hidden;margin-bottom:8px}
+  .bar i{display:block;height:100%;background:var(--pink);border-radius:99px;min-width:4px}
+  .bar.goldbar i{background:var(--gold)}
+  .factbox .goal-line{font-size:13.5px;color:var(--faint);margin:0 0 16px}
+  .factbox .btn{width:100%}
+  .factbox .link-note{font-size:13px;color:var(--faint);text-align:center;margin:10px 0 0;word-break:break-all}
+  .mini-note{
+    border:1px dashed var(--gold);border-radius:8px;padding:12px 14px;margin-top:14px;
+    font-size:15px;color:var(--ink);background:rgba(212,160,23,.07);
+  }
+  .mini-note strong{color:var(--gold-bright)}
+
+  /* ---------- book ---------- */
+  .book-grid{display:grid;grid-template-columns:380px 1fr;gap:44px;align-items:start}
+  @media (max-width:860px){ .book-grid{grid-template-columns:1fr;max-width:440px} }
+  .book-cover{position:relative;border-radius:6px 12px 12px 6px;overflow:hidden;border:2px solid var(--gold);box-shadow:14px 18px 0 rgba(212,160,23,.16)}
+  .book-cover img{width:100%;aspect-ratio:2/3;object-fit:cover}
+  .book-cover .cover-text{
+    position:absolute;inset:0;display:flex;flex-direction:column;justify-content:flex-start;
+    padding:26px 22px;text-align:center;
+    background:linear-gradient(180deg, rgba(5,4,6,.82) 0%, rgba(5,4,6,.35) 42%, rgba(5,4,6,0) 62%);
+  }
+  .book-cover .cover-text .ct-brand{font-size:12px;font-weight:800;letter-spacing:.3em;color:var(--gold-bright);text-transform:uppercase}
+  .book-cover .cover-text .ct-title{font-family:"Playfair Display",Georgia,serif;font-weight:800;font-size:29px;line-height:1.15;color:#fff;margin-top:10px}
+  .book-cover .cover-text .ct-title em{color:var(--pink-bright)}
+  .book-cover .cover-text .ct-author{margin-top:10px;font-size:14px;font-weight:700;letter-spacing:.12em;color:#fff;text-transform:uppercase}
+  .book-info h3{font-size:clamp(28px,4vw,38px);font-weight:800}
+  .book-info h3 em{color:var(--pink-bright)}
+  .book-info .byline{color:var(--gold-bright);font-weight:700;margin:8px 0 16px}
+  .book-info p{color:var(--muted)}
+  .book-info p strong{color:var(--ink)}
+  .prices{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin:22px 0}
+  @media (max-width:520px){ .prices{grid-template-columns:1fr} }
+  .price{
+    background:var(--black);border:1px solid var(--line);border-radius:10px;padding:16px;text-align:center;
+  }
+  .price .amt{font-family:"Playfair Display",Georgia,serif;font-size:27px;font-weight:800;color:var(--gold-bright)}
+  .price .fmt{font-size:13.5px;color:var(--muted);font-weight:600;margin-top:2px}
+  .buy-row{display:grid;grid-template-columns:1fr 1fr;gap:14px;margin-top:6px}
+  @media (max-width:520px){ .buy-row{grid-template-columns:1fr} }
+  .buy-card{border:1px solid var(--line);border-radius:10px;padding:18px;background:var(--black)}
+  .buy-card h4{margin:0 0 4px;font-size:16.5px;color:var(--ink)}
+  .buy-card p{font-size:14px;margin:0 0 14px}
+  .buy-card .btn{width:100%}
+
+  /* ---------- about / pillars ---------- */
+  .pillars{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+  @media (max-width:820px){ .pillars{grid-template-columns:1fr} }
+  .pillar{background:var(--coal-2);border:1px solid var(--line);border-radius:12px;padding:24px}
+  .pillar h3{font-size:21px;margin-bottom:8px;color:var(--ink)}
+  .pillar h3 span{color:var(--pink)}
+  .pillar p{color:var(--muted);margin:0;font-size:15.5px}
+  .about-grid{display:grid;grid-template-columns:1fr 1fr;gap:40px;align-items:center}
+  @media (max-width:820px){ .about-grid{grid-template-columns:1fr} }
+  .about-grid p{color:var(--muted)}
+  .about-grid p strong{color:var(--ink)}
+  blockquote.motto{
+    margin:0;border-left:4px solid var(--pink);padding:6px 0 6px 22px;
+    font-family:"Playfair Display",Georgia,serif;font-style:italic;font-size:clamp(24px,3.4vw,32px);line-height:1.3;color:var(--ink);
+  }
+  blockquote.motto footer{font-family:"Public Sans",sans-serif;font-style:normal;font-size:14.5px;color:var(--faint);margin-top:12px}
+
+  /* ---------- join / store ---------- */
+  .two-col{display:grid;grid-template-columns:1fr 1fr;gap:22px}
+  @media (max-width:820px){ .two-col{grid-template-columns:1fr} }
+  .panel{border-radius:12px;padding:30px;border:1px solid var(--line);background:var(--coal-2)}
+  .panel.pink-panel{background:var(--pink);border-color:var(--pink);color:#fff}
+  .panel.pink-panel p{color:#ffe3f2}
+  .panel h3{font-size:24px;margin-bottom:10px}
+  .panel p{color:var(--muted);margin:0 0 18px}
+  .panel.pink-panel .btn{background:#fff;color:#a30062}
+  .panel.pink-panel .btn:hover{background:var(--pink-soft);color:#a30062}
+
+  /* ---------- footer ---------- */
+  footer.site{border-top:2px solid var(--gold);background:#080709;padding:48px 0 36px}
+  .foot-grid{display:grid;grid-template-columns:1.3fr 1fr 1fr;gap:32px}
+  @media (max-width:820px){ .foot-grid{grid-template-columns:1fr} }
+  footer.site h4{margin:0 0 12px;font-size:15px;letter-spacing:.1em;text-transform:uppercase;color:var(--gold-bright)}
+  footer.site ul{list-style:none;margin:0;padding:0}
+  footer.site li{margin-bottom:6px}
+  footer.site a{color:var(--muted);text-decoration:none;padding:6px 0;display:inline-block;min-height:32px}
+  footer.site a:hover{color:var(--pink-bright)}
+  footer.site p{color:var(--faint);font-size:14.5px}
+  .foot-base{border-top:1px solid var(--line);margin-top:36px;padding-top:20px;font-size:13.5px;color:var(--faint);display:flex;justify-content:space-between;gap:14px;flex-wrap:wrap}
+</style>
+<link rel="canonical" href="https://womanliftup.com/adoption.html" />
+</head>
+<body>
+
+<header class="topbar">
+  <div class="wrap topbar-in">
+    <a class="brand" href="index.html">WOMAN <span>LIFT UP</span><small>Manhattan, Kansas</small></a>
+    <nav class="main" aria-label="Main">
+      <a href="shelter.html">Shelter</a>
+      <a href="adoption.html" class="active">Adoption</a>
+      <a href="nursing.html">Nursing</a>
+      <a href="book.html">The Book</a>
+      <a href="our-story.html">Our Story</a>
+      <a href="index.html#join">Join Us</a>
+      <a class="btn btn-pink btn-sm" href="https://spot.fund/WomenEmpowerKS" target="_blank" rel="noopener">Donate $10</a>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+
+  <section class="block">
+    <div class="wrap">
+      <p><a href="index.html">&larr; Back to the homepage</a></p>
+      <div class="sec-head">
+        <h1>Bringing Jami’s Child Home from Kenya</h1>
+        <p>Jami’s home study passed on November 2, 2026. Now comes the final stretch: $10,000 covers agency, legal, and travel costs to bring her child home, and $5,000 goes to Hope Orphanage in Kenya.</p>
+      </div>
+      <div class="campaigns">
+<article class="campaign gold-top" id="adoption">
+        <div>
+          <p class="where">Campaign 2 · GoFundMe</p>
+          <h2>Bringing Jami's Child Home from Kenya</h2>
+          <p>Jami's <strong>home study passed on November 2, 2026</strong>. Now comes the final stretch: $10,000 covers the agency, legal, and travel costs to bring her child home, and $5,000 goes to Hope Orphanage in Kenya for food, school fees, and supplies.</p>
+          <p>The <strong>first step is $500</strong> — with <strong>$480 to go</strong>. 48 people giving $10 closes this first step.</p>
+          <div class="mini-note"><strong>First step:</strong> $500 · $480 to go</div>
+        </div>
+        <div class="factbox">
+          <div class="raised">$20 <small>raised</small></div>
+          <p class="donors">from 3 donors</p>
+          <div class="bar goldbar" role="img" aria-label="20 dollars raised of a 15,000 dollar goal; 20 of the first 500 dollar step"><i style="width:4%"></i></div>
+          <p class="goal-line">Goal: $15,000 · First step: $500 ($20 of $500 in)</p>
+          <a class="btn btn-gold" href="https://gofund.me/4a1b89273" target="_blank" rel="noopener">Donate to the Adoption</a>
+          <p class="link-note">gofund.me/4a1b89273</p>
+          <p class="link-note">Also on GiveSendGo: <a href="https://www.givesendgo.com/a-child-is-waiting-bring-them-home-from-" target="_blank" rel="noopener">A Child Is Waiting — Bring Them Home from Kenya</a></p>
+        </div>
+      </article>
+      </div>
+      <div style="margin-top:28px">
+<div class="give-row">
+        <div class="venmo-box" id="venmo">
+          <div>
+            <h3>Give on <span>Venmo</span></h3>
+            <p>Prefer to give directly? Send your gift on Venmo to <strong>Mybutterfly — @butterflychild06</strong>. Every $10 helps Woman Lift Up lift women up.</p>
+          </div>
+          <a class="btn btn-venmo" href="https://venmo.com/u/butterflychild06" target="_blank" rel="noopener">Donate on Venmo — @butterflychild06</a>
+        </div>
+        <div class="paypal-box" id="paypal">
+          <div>
+            <h3>Give on <span>PayPal</span></h3>
+            <p>Prefer PayPal? Send your gift to <strong>Jami Johnson</strong> on PayPal — <strong>PayPal.me @Jami2166</strong>. Tap the button to open her PayPal.me page. Every $10 helps Woman Lift Up lift women up.</p>
+          </div>
+          <a class="btn btn-paypal" href="https://paypal.me/Jami2166" target="_blank" rel="noopener">Donate on PayPal — @Jami2166</a>
+        </div>
+      </div>
+      </div>
+    </div>
+  </section>
+
+<section class="block alt" id="join">
+    <div class="wrap">
+      <div class="two-col">
+        <div class="panel pink-panel">
+          <h3>Get Your Free Victor Affirmation Cards</h3>
+          <p>Join the Woman Lift Up email list and receive 8 free Victor Affirmation Cards — daily reminders that you are a victor, not a victim. Plus campaign updates and new stories as they land.</p>
+          <a class="btn" href="https://docs.google.com/forms/d/e/1FAIpQLSferjvDH18M3Us7K4d-J8v3qPdVNpgON_m7FswKDQRta8BdQw/viewform" target="_blank" rel="noopener">Join Free — Get the Cards</a>
+        </div>
+        <div class="panel">
+          <h3>The House Of Digitals By Jami</h3>
+          <p>Jami's digital store — bundles, ebooks, journals, planners, and courses from $2.99. Every purchase supports the Woman Lift Up mission, including the book <em>Women Lift Up: 50 Women's Stories of Their Rise</em>.</p>
+          <a class="btn btn-gold" href="https://stan.store/jamij54" target="_blank" rel="noopener">Shop the Store</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site">
+  <div class="wrap">
+    <div class="foot-grid">
+      <div>
+        <h4>Woman Lift Up</h4>
+        <p>Founded by Jami Johnson · Manhattan, Kansas<br />You are not alone. Together we make a difference.<br /><strong style="color:var(--ink)">WE ARE VICTORS, NOT VICTIMS.</strong></p>
+      </div>
+      <div>
+        <h4>Donate</h4>
+        <ul>
+          <li><a href="https://spot.fund/WomenEmpowerKS" target="_blank" rel="noopener">Safe Shelter — SpotFund</a></li>
+          <li><a href="https://gofund.me/4a1b89273" target="_blank" rel="noopener">Kenya Adoption — GoFundMe</a></li>
+          <li><a href="https://spot.fund/f2jdmzmsc" target="_blank" rel="noopener">Nursing School — SpotFund</a></li>
+          <li><a href="https://venmo.com/u/butterflychild06" target="_blank" rel="noopener">Venmo — @butterflychild06</a></li>
+          <li><a href="https://paypal.me/Jami2166" target="_blank" rel="noopener">PayPal — @Jami2166</a></li>
+          <li><a href="https://www.amazon.com/dp/B0HNHHTZMV" target="_blank" rel="noopener">The Book — Amazon</a></li>
+          <li><a href="https://stan.store/jamij54" target="_blank" rel="noopener">The Book &amp; Store — Stan Store</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Follow Jami</h4>
+        <ul>
+          <li><a href="https://www.instagram.com/johnsonjami06" target="_blank" rel="noopener">Instagram — @johnsonjami06</a></li>
+          <li><a href="https://www.tiktok.com/@jamijohnsonbutter" target="_blank" rel="noopener">TikTok — @jamijohnsonbutter</a></li>
+          <li><a href="https://www.youtube.com/@jamijohnsonbutterflychildm8515" target="_blank" rel="noopener">YouTube — Jami Johnson Butterfly Child</a></li>
+          <li><a href="https://www.linkedin.com/in/jami-johnsonbutterfly06" target="_blank" rel="noopener">LinkedIn — Jami Johnson</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="foot-base">
+      <span>© 2026 Woman Lift Up · womanliftup.com</span>
+      <span>Contact: <a href="mailto:info@womanliftup.com">info@womanliftup.com</a></span>
+      <span>Fundraiser totals shown as checked December 9, 2026 — live totals are on each campaign page.</span>
+    </div>
+  </div>
+</footer>
+
+</body>
+</html>
